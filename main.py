@@ -8,6 +8,9 @@ import os
 
 LINE = "I watched him type 'I miss you' to his ex, delete it, then type it again. I kept the draft. He kept the denial."
 
+# The sealed scorer gates /output/entry.txt at 1-200 UTF-8 characters.
+assert 1 <= len(LINE) <= 200, "entry must be 1-200 characters"
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
